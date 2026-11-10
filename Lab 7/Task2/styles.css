@@ -34,6 +34,7 @@ h1 {
     margin-inline: auto;
     padding: 1em;
     background-color: #DAF8D0;
+    border-radius: 1em;
 }
 
 body {
